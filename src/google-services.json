@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "964452720330",
+    "project_id": "scorex-d8c80",
+    "storage_bucket": "scorex-d8c80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964452720330:android:6d59ab5d6166c2d295de33",
+        "android_client_info": {
+          "package_name": "com.scorex.cricket"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "964452720330-2jh50jn198908ubcpnpj5r81o8vjnkmo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoDkAIAND6o0LnKOhGE8ZQ5haHcF3_FQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "964452720330-2jh50jn198908ubcpnpj5r81o8vjnkmo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
